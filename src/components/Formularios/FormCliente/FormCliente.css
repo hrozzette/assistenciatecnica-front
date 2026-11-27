@@ -1,0 +1,73 @@
+
+.form-cliente-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(29, 53, 87, 0.10);
+}
+
+.form-cliente-container h2 {
+    color: #1d3557;
+    margin-bottom: 25px;
+}
+
+.form-cliente {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo-cliente {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-cliente label {
+    font-weight: bold;
+    color: #333333;
+}
+
+.campo-cliente input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.campo-cliente input:focus {
+    outline: none;
+    border-color: #1d3557;
+}
+
+.botoes-cliente {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 12px;
+}
+
+.botoes-cliente button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1d3557;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.botoes-cliente button:hover {
+    background-color: #294d78;
+}
+
+.botoes-cliente .botao-cancelar {
+    background-color: #6c757d;
+}
+
+@media (max-width: 600px) {
+    .form-cliente {
+        grid-template-columns: 1fr;
+    }
+}

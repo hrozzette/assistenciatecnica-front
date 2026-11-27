@@ -1,0 +1,43 @@
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: #1d3557;
+    color: white;
+}
+
+.navegacao h2 {
+    font-size: 22px;
+}
+
+.navegacao nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navegacao a:hover {
+    text-decoration: underline;
+}
+
+.navegacao button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: #1d3557;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navegacao button:hover {
+    background-color: #e5eaf0;
+}

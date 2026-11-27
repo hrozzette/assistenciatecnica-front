@@ -1,0 +1,16 @@
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+button {
+    transition: background-color 0.2s ease;
+}

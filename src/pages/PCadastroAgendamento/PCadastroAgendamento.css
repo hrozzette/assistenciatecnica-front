@@ -1,0 +1,130 @@
+
+.pagina-cadastro-agendamento {
+    min-height: 100vh;
+    background-color: #f4f6fa;
+}
+
+.cadastro-agendamento-conteudo {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+.cadastro-agendamento-cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cadastro-agendamento-cabecalho h1 {
+    color: #1d3557;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.cadastro-agendamento-cabecalho p {
+    color: #666666;
+    font-size: 16px;
+}
+
+.form-agendamento-container {
+    width: 100%;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(29, 53, 87, 0.10);
+    box-sizing: border-box;
+}
+
+.form-agendamento h2 {
+    color: #1d3557;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.campos-agendamento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo-agendamento {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-agendamento label {
+    color: #333333;
+    font-weight: 600;
+}
+
+.campo-agendamento input,
+.campo-agendamento select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.campo-agendamento input:focus,
+.campo-agendamento select:focus {
+    outline: none;
+    border-color: #1d3557;
+}
+
+.campo-agendamento select:disabled {
+    background-color: #f4f6fa;
+    cursor: not-allowed;
+}
+
+.botoes-form-agendamento {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.botoes-form-agendamento button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1d3557;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.botoes-form-agendamento button:hover {
+    background-color: #294d78;
+}
+
+.botoes-form-agendamento button:first-child {
+    background-color: #6c757d;
+}
+
+.botoes-form-agendamento button:first-child:hover {
+    background-color: #565e64;
+}
+
+@media (max-width: 768px) {
+    .cadastro-agendamento-conteudo {
+        padding: 30px 0;
+    }
+
+    .form-agendamento-container {
+        padding: 20px;
+    }
+
+    .campos-agendamento {
+        grid-template-columns: 1fr;
+    }
+
+    .botoes-form-agendamento {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,51 @@
+
+.pagina-equipamentos {
+    min-height: 100vh;
+    background-color: #f4f6fa;
+}
+
+.equipamentos-conteudo {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.equipamentos-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.equipamentos-cabecalho h1 {
+    color: #1d3557;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.equipamentos-cabecalho p {
+    color: #666666;
+}
+
+.botao-cadastrar-equipamento {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1d3557;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.botao-cadastrar-equipamento:hover {
+    background-color: #294d78;
+}
+
+@media (max-width: 650px) {
+    .equipamentos-cabecalho {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

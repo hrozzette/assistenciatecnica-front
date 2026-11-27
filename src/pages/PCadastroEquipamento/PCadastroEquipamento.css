@@ -1,0 +1,28 @@
+
+.pagina-cadastro-equipamento {
+    min-height: 100vh;
+    background-color: #f4f6fa;
+}
+
+.cadastro-equipamento-conteudo {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+.cadastro-equipamento-cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cadastro-equipamento-cabecalho h1 {
+    color: #1d3557;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.cadastro-equipamento-cabecalho p {
+    color: #666666;
+    font-size: 16px;
+}
